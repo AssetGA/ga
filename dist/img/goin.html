@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css?family=Fira+Sans:100,300,400,500,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="goin">
+            <div class="register-block">
+                <div class="block">
+                    <form id="form">
+                        <p class="form__p">АВТОРИЗАЦИЯ</p>
+                            <span class="xbutton">
+                                <a href="index.html">
+                                    <img src="images/xbutton.svg" alt="">
+                                </a>
+                            </span>
+                        <br>
+                        <p>Для получения доступа к сайту необходимо <a class="register-on" href="register.html">зарегистрироваться</a> </p>
+                        <input id="mail" type="email" class="menu" placeholder="example@gmail.com" required><span></span><br>
+                        <input id="password"  type="password" class="menu" pattern="[0-9]{7,}" required placeholder="Введите пароль"><span></span><br>                    
+                        <p> <a class="register-on" href="index.html">Забыли пароль?</a></p>
+                        <div class="button">
+                            <label class="qwe red" for="button"><input id="button" form="form" type="submit">ВОЙТИ</label>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+     
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/libs.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

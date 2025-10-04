@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css?family=Fira+Sans:100,300,400,500,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="register">
+            <div class="register-block">
+                <div class="block">
+                    <form id="form">
+                        <p class="form__p">РЕГИСТРАЦИЯ</p>
+                            <span class="xbutton">
+                                <a href="index.html">
+                                    <img src="images/xbutton.svg" alt="">
+                                </a>
+                            </span>
+                        <br>
+                        <input id="name" type="name" class="menu" placeholder="Имя" required><span></span><br>
+                        <input id="surname" type="name" class="menu" placeholder="Фамилия" required><span></span><br>
+                        <input id="city" type="name" class="menu" placeholder="Город" required><span></span><br>
+                        <input id="mail" type="email" class="menu" placeholder="example@gmail.com" required><span></span><br>
+                        <input id="password"  type="password" class="menu" pattern="[0-9]{7,}" required placeholder="Введите пароль"><span></span><br>
+                        <input ud="password" type="password" class="menu" placeholder="Повторите пароль" required pattern="[0-9]{7,}"><span></span><br>
+                        <p>Введите число с картинки</p><br>
+                        <label class="pic" for="number"></label><input id="number" type="text" class="picinput" pattern="[0-9]{5}"  placeholder="Введите 5 цифр" required><span></span>
+                        <div class="button">
+                            <label class="qwe" for="button"><input id="button" form="form" type="submit">Зарегистрироваться</label>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+     
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/libs.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
